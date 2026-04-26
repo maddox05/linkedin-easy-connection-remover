@@ -35,8 +35,7 @@ icons/                  Extension icons (add 16/32/48/128 PNGs)
 
 ## Permissions
 
-- `host_permissions`: `*://*.linkedin.com/*` — the extension only has access to LinkedIn.
-- `permissions`: `storage` — reserved for future preferences (currently unused).
+The extension declares no `permissions` or `host_permissions`. Site access is granted by the content script's `matches: ["*://*.linkedin.com/*"]`, so the extension can only read or modify pages on `linkedin.com`.
 
 ## Safety notes
 
