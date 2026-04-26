@@ -1,0 +1,37 @@
+body {
+  width: 280px;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+main {
+  padding: 14px 16px;
+}
+
+h1 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+p {
+  font-size: 12px;
+  margin: 0 0 12px;
+  color: #555;
+  line-height: 1.4;
+}
+
+#open-connections {
+  width: 100%;
+  padding: 8px 14px;
+  border-radius: 16px;
+  border: 1px solid #0a66c2;
+  background: #0a66c2;
+  color: #fff;
+  font: 600 13px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+#open-connections:hover {
+  background: #084c91;
+  border-color: #084c91;
+}
